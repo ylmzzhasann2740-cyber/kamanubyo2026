@@ -1,0 +1,201 @@
+/* ===================================================
+   KAMAN UBYO 2026 - DARK AGENCY (KOYU AJANS) TEMA
+=================================================== */
+
+/* Evrensel Kutu Modeli (Responsive taşmaları önler) */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html { 
+    scroll-behavior: smooth; 
+}
+
+/* ================= ÖZEL SCROLLBAR (Yeni Eklenti) ================= */
+::-webkit-scrollbar {
+    width: 12px;
+}
+::-webkit-scrollbar-track {
+    background: #0f1218; 
+}
+::-webkit-scrollbar-thumb {
+    background: #334155; 
+    border-radius: 6px;
+    border: 3px solid #0f1218;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #ffb703; 
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0f1218; /* Koyu lacivert/siyah arka plan */
+    color: #cbd5e1; /* Açık gri/beyaz metin */
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+    text-rendering: optimizeLegibility; /* Fontların daha keskin render edilmesini sağlar */
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ---------------------------------------------------
+   SABİT ÜST MENÜ (Dark Mode)
+--------------------------------------------------- */
+.ust-sabit-bar {
+    position: fixed;
+    top: 0; left: 0; width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #0f1218; 
+    border-bottom: 1px solid #1e2532; 
+    transition: 0.3s;
+}
+
+.ajans-logo { 
+    display: flex; align-items: center; gap: 15px; 
+    text-decoration: none; 
+}
+
+.logo-kutu { 
+    display: inline-flex; align-items: center; justify-content: center; 
+    background-color: transparent; 
+    color: #ffb703; 
+    border: 2px solid #ffb703; 
+    border-radius: 8px; 
+    font-size: 0.9rem; font-weight: 700; font-family: 'Montserrat', sans-serif; 
+    padding: 5px 10px;
+}
+
+.logo-metin {
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin: 0;
+    letter-spacing: 1px;
+    text-transform: lowercase; 
+}
+
+.ana-menu ul {
+    list-style: none; display: flex; gap: 30px; margin: 0; padding: 0;
+}
+
+.ana-menu a {
+    text-decoration: none;
+    color: #94a3b8; 
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.2s ease;
+}
+
+.ana-menu a:hover, .ana-menu a.aktif, .vurgulu-link {
+    color: #ffb703 !important; 
+}
+
+/* ---------------------------------------------------
+   YENİ GİRİŞ EKRANI (Ajans Stili İkiye Bölünmüş)
+--------------------------------------------------- */
+.karanlik-giris-alani {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 150px auto 100px auto;
+    padding: 0 40px;
+}
+
+.giris-metin-kismi { flex: 1; }
+.giris-gorsel-kismi { flex: 1; text-align: right; }
+
+.giris-gorsel-kismi img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+.rozet {
+    display: inline-block;
+    border: 1px solid rgba(255, 183, 3, 0.3);
+    background-color: rgba(255, 183, 3, 0.05);
+    color: #ffb703;
+    padding: 6px 16px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.karanlik-giris-alani h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 0 0 20px 0;
+    color: #ffffff;
+}
+
+.sari-metin { color: #ffb703; }
+
+.karanlik-giris-alani p {
+    color: #94a3b8;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    max-width: 90%;
+}
+
+.btn-saydam:hover { 
+    border-color: #ffb703 !important; 
+    color: #ffb703 !important; 
+}
+
+/* ---------------------------------------------------
+   İÇERİK ALANI (Tarih, Nüfus vb. Alt Sayfalar)
+--------------------------------------------------- */
+.alt-sayfa-icerik { max-width: 900px; margin: 140px auto 80px auto; padding: 0 20px; }
+.bilgi-kutusu { border: none; padding: 0; }
+.bilgi-kutusu h2 { color: #ffffff; font-size: 3.5rem; font-weight: 800; margin-bottom: 10px; }
+
+/* ---------------------------------------------------
+   ALT SAYFA KARTLARI & VURGULAR
+--------------------------------------------------- */
+.vurgulu-kart { border-color: rgba(255, 183, 3, 0.3); }
+.form-kart { transition: transform 0.3s; }
+.form-kart:hover { transform: translateY(-5px); border-color: rgba(255, 183, 3, 0.6); }
+.form-kart h2 { color: #ffffff; font-size: 1.8rem; font-weight: 800; }
+
+.mevsim-kart {
+    background-color: #1a202c; padding: 25px; border-radius: 12px; text-align: center;
+    border-top: 4px solid #334155; transition: 0.3s;
+}
+.mevsim-kart:hover { border-color: #ffb703; box-shadow: 0 10px 20px rgba(0,0,0,0.5); transform: translateY(-5px); }
+.mevsim-ikon { font-size: 2.5rem; margin-bottom: 15px; }
+.mevsim-kart h4 { color: #ffffff; font-size: 1.2rem; font-weight: 700; margin: 0 0 10px 0; text-transform: uppercase; }
+.mevsim-kart p { font-size: 0.95rem; color: #94a3b8; margin: 0; }
+
+/* ---------------------------------------------------
+   ANİMASYONLAR
+--------------------------------------------------- */
+.tekrar-animasyon span { display: inline-block; opacity: 0; }
+@keyframes kelimeGelsin { 
+    0% { opacity: 0; transform: translateX(-50px); } 
+    10% { opacity: 1; transform: translateX(0); } 
+    45% { opacity: 1; transform: translateX(0); } 
+    55% { opacity: 0; transform: translateX(50px); } 
+    100% { opacity: 0; } 
+}
+
+/* ---------------------------------------------------
+   MOBİL UYUM (Medya Sorguları)
+--------------------------------------------------- */
+@media screen and (max-width: 768px) {
+    .ust-sabit-bar { padding: 15px 20px; flex-direction: column; gap: 15px; }
+    .karanlik-giris-alani { flex-direction: column; text-align: center; margin-top: 180px; padding: 0 20px; }
+    .giris-gorsel-kismi { text-align: center; }
+    .karanlik-giris-alani h1 { font-size: 2.5rem; }
+    .ana-menu ul { gap: 15px; flex-wrap: wrap; justify-content: center; }
+}

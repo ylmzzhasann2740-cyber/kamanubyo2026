@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaman UBYO - Nüfus ve İstatistikler</title>
+    
+    <meta name="description" content="Kaman Uygulamalı Bilimler Yüksekokulu (UBYO) öğrenci nüfusu, yıllık kayıt oranları ve mezun istatistikleri.">
+    <meta name="author" content="Hasan Yılmaz">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+
+    <style>
+        .ist-karti { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .ist-karti:hover { transform: translateY(-10px); box-shadow: 0 10px 25px rgba(255, 183, 3, 0.2) !important; }
+    </style>
+</head>
+<body class="alt-sayfa" style="background-color: #12161f; color: #ffffff;">
+
+    <header class="ust-sabit-bar">
+        <div class="logo-alan">
+            <a href="index.html" class="ajans-logo">
+                <span class="logo-kutu">DİJİTAL REHBER</span>
+                <span class="logo-metin">kamanubyo2026</span>
+            </a>
+        </div>
+        
+        <nav class="ana-menu" aria-label="Ana Menü">
+            <ul style="list-style: none; display: flex; gap: 30px; margin: 0; padding: 0;">
+               <li><a href="kamanubyo.html" style="text-decoration: none; color: #cbd5e1;">KamanUBYO</a></li>
+                <li><a href="tarih.html" style="text-decoration: none; color: #cbd5e1;">Tarihçe</a></li>
+                <li><a href="bolumler.html" style="text-decoration: none; color: #cbd5e1;">Bölümler</a></li>
+                <li><a href="nufus.html" style="text-decoration: none; color: #ffb703; font-weight: bold;">Kampüs Nüfusu</a></li>
+                <li><a href="barinma.html" style="text-decoration: none; color: #cbd5e1;">Barınma ve Ulaşım</a></li>
+                <li><a href="iletisim.html" style="text-decoration: none; color: #cbd5e1;">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="icerik-alani" style="padding: 120px 5% 80px 5%; text-align: center;">
+        
+        <h1 style="color: #6b8e6b; font-size: 2.5rem; margin-bottom: 20px;">Kampüs Nüfusu ve Öğrenci İstatistikleri</h1>
+        <p style="font-size: 1.1rem; line-height: 1.8; color: #cbd5e1; max-width: 900px; margin: 0 auto 60px auto;">
+            Kaman Uygulamalı Bilimler Yüksekokulu, her yıl Türkiye'nin dört bir yanından gelen yüzlerce yeni öğrenciye ev sahipliği yaparak Kaman ilçesinin demografik ve kültürel yapısına büyük bir canlılık katmaktadır.
+        </p>
+
+        <div class="istatistik-kartlari" style="display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; max-width: 1200px; margin: 0 auto 70px auto;">
+            
+            <div class="ist-karti" style="flex: 1 1 200px; background-color: #1a202c; padding: 40px 20px; border-radius: 15px; border-bottom: 5px solid #ffb703; box-shadow: 0 4px 15px rgba(0,0,0,0.4);">
+                <div style="font-size: 3.5rem; margin-bottom: 15px;">👥</div>
+                <div style="font-size: 2.8rem; font-weight: 800; color: #e2e8f0; font-family: 'Montserrat', sans-serif;">1.200+</div>
+                <h3 style="font-size: 1.1rem; color: #a0aec0; margin-top: 10px; font-weight: 400;">Aktif Öğrenci Sayısı</h3>
+            </div>
+
+            <div class="ist-karti" style="flex: 1 1 200px; background-color: #1a202c; padding: 40px 20px; border-radius: 15px; border-bottom: 5px solid #6b8e6b; box-shadow: 0 4px 15px rgba(0,0,0,0.4);">
+                <div style="font-size: 3.5rem; margin-bottom: 15px;">📥</div>
+                <div style="font-size: 2.8rem; font-weight: 800; color: #e2e8f0; font-family: 'Montserrat', sans-serif;">350</div>
+                <h3 style="font-size: 1.1rem; color: #a0aec0; margin-top: 10px; font-weight: 400;">Yıllık Ortalama Yeni Kayıt</h3>
+            </div>
+
+            <div class="ist-karti" style="flex: 1 1 200px; background-color: #1a202c; padding: 40px 20px; border-radius: 15px; border-bottom: 5px solid #4a90e2; box-shadow: 0 4px 15px rgba(0,0,0,0.4);">
+                <div style="font-size: 3.5rem; margin-bottom: 15px;">🎓</div>
+                <div style="font-size: 2.8rem; font-weight: 800; color: #e2e8f0; font-family: 'Montserrat', sans-serif;">2.500+</div>
+                <h3 style="font-size: 1.1rem; color: #a0aec0; margin-top: 10px; font-weight: 400;">Toplam Mezun</h3>
+            </div>
+
+            <div class="ist-karti" style="flex: 1 1 200px; background-color: #1a202c; padding: 40px 20px; border-radius: 15px; border-bottom: 5px solid #e53e3e; box-shadow: 0 4px 15px rgba(0,0,0,0.4);">
+                <div style="font-size: 3.5rem; margin-bottom: 15px;">👨‍🏫</div>
+                <div style="font-size: 2.8rem; font-weight: 800; color: #e2e8f0; font-family: 'Montserrat', sans-serif;">45</div>
+                <h3 style="font-size: 1.1rem; color: #a0aec0; margin-top: 10px; font-weight: 400;">Akademik & İdari Kadro</h3>
+            </div>
+
+        </div>
+
+        <div style="background-color: #1a202c; padding: 40px; border-radius: 12px; max-width: 1000px; margin: 0 auto; text-align: left; box-shadow: 0 4px 15px rgba(0,0,0,0.4); border-left: 5px solid #ffb703;">
+            <h2 style="color: #e2e8f0; font-size: 1.8rem; margin-bottom: 20px; font-family: 'Montserrat', sans-serif;">Kaman'a Değer Katan Genç Nüfus</h2>
+            
+            <p style="font-size: 1rem; color: #a0aec0; line-height: 1.7; margin-bottom: 15px;">
+                Okulumuzun nüfusu sadece kampüs sınırları içinde kalmamakta, aynı zamanda Kaman ilçesinin sosyo-ekonomik yapısına doğrudan etki etmektedir. Her eğitim-öğretim yılı başında ilçeye gelen yüzlerce öğrenci, esnafa can suyu olurken sosyal ve kültürel etkileşimi de artırmaktadır.
+            </p>
+            <p style="font-size: 1rem; color: #a0aec0; line-height: 1.7;">
+                Mezun olan her bir öğrencimiz ise Kaman'ın gönüllü bir turizm elçisi olarak Türkiye'nin farklı şehirlerinde okulumuzun ve ilçemizin adını gururla temsil etmektedir. Dinamik ve sürekli yenilenen bu genç nüfus, Kaman UBYO'nun en büyük zenginliğidir.
+            </p>
+        </div>
+
+    </main>
+
+    <footer style="background-color: #0c121d; color: #ffffff; padding: 60px 5% 30px 5%; margin-top: 80px; border-top: 1px solid #1a202c;">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 60px; align-items: center;">
+            
+            <div style="flex: 1 1 400px; text-align: left;">
+                <h3 style="color: #6b8e6b !important; font-size: 2rem; margin-bottom: 25px; font-family: 'Montserrat', sans-serif;">İletişim Bilgileri</h3>
+                <p style="margin: 12px 0; font-size: 1.05rem; line-height: 1.6;">
+                    📍 <strong style="color: #e2e8f0;">Adres:</strong> Hacıpınar Mah. Şehit Uzman Çavuş Bahtiyar Şimşek Cad. No:147 Kaman/KIRŞEHİR
+                </p>
+                <p style="margin: 12px 0; font-size: 1.05rem;">
+                    📞 <strong style="color: #e2e8f0;">Telefon:</strong> +90 (0386) 280 45 12
+                </p>
+                <p style="margin: 12px 0; font-size: 1.05rem;">
+                    ✉️ <strong style="color: #e2e8f0;">E-Posta:</strong> kamanubyo2026@ahievran.edu.tr
+                </p>
+            </div>
+
+            <div style="flex: 0 0 350px; width: 350px; height: 350px; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.5); margin: 0 auto;">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3106.634123517178!2d33.7226051!3d39.3512398!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14d0a3d4f40d3ab9%3A0x6fb8c9f0e1f7a1b0!2sKaman%20Uygulamal%C4%B1%20Bilimler%20Y%C3%BCksekokulu!5e0!3m2!1str!2str!4v1700000000000!5m2!1str!2str" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Kaman UBYO Kampüs Haritası"></iframe>
+            </div>
+
+        </div>
+
+        <div style="border-top: 1px solid #1a202c; margin-top: 50px; padding-top: 30px; text-align: center; color: #718096; font-size: 0.9rem;">
+            Kırşehir Ahi Evran Üniversitesi | Kaman Uygulamalı Bilimler Yüksekokulu | kamanubyo2026 | kamanubyo2026.xyz © 2026
+        </div>
+    </footer>
+
+</body>
+</html>
